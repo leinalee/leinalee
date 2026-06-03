@@ -1,4 +1,3 @@
-```markdown
 ## Hi, I'm Kiyoun
 
 Financial Data Platform & CRM specialist with 10 years of experience in banking IT.
@@ -14,20 +13,7 @@ Currently exploring **AI-powered CDP (Customer Data Platform)** and **data-drive
 
 ### Tech Stack
 
-**Languages & Frameworks**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Data & Analytics**
-
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+`Java` `SQL` `Python` `Linux` `Git` `Google Analytics`
 
 ### Certifications
 
@@ -42,8 +28,3 @@ Currently exploring **AI-powered CDP (Customer Data Platform)** and **data-drive
 - AI-powered Marketing Automation
 - Customer Segmentation & Personalization
 - Data-Driven Decision Making in Finance
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](LinkedIn주소입력)
-```
